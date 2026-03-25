@@ -1,0 +1,210 @@
+{
+  "heading": "SE6_Active and Passive Voice (MCQs)",
+  "topics": [
+    {
+      "heading": "Active and Passive Voice (MCQs)",
+      "questions": [
+  {
+    "questionNo": 1,
+    "question": [
+      "A student is reviewing her grammar notes and wants to make sure she can identify correctly formed passive voice sentences. <b><i>Her teacher asks her to pick the one that is correct.</b></i>"
+    ],
+    "options": [
+      {"text": "The letter written by the secretary before noon."},
+      {"text": "The trophy was awarded to the winning team by the judges."},
+      {"text": "The documents were signing by the manager this morning."},
+      {"text": "The cake baked by my mother for the celebration."}
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 2,
+    "question": [
+      "A teacher writes four sentences on the board and tells the class that one of them contains an error in passive voice construction.<b><i> Which one is it</b></i>?"
+    ],
+    "options": [
+      {"text": "The injured bird was carried to the vet by the children."},
+      {"text": "The new road was built in less than six months."},
+      {"text": "The painting has been restored by a team of experts."},
+      {"text": "The report was wrote by the senior analyst last Friday."}
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 3,
+    "question": [
+      "A teacher gives four sentences and tells the class that three share the same voice. <b><i>One is the odd one out. Which sentence does NOT belong with the others</b></i>?"
+    ],
+    "options": [
+      {"text": "The windows were cleaned by the maintenance crew early that morning."},
+      {"text": "The announcement was made before the assembly began."},
+      {"text": "The students completed their assignments before the deadline."},
+      {"text": "The injured player was carried off the field by his teammates."}
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 4,
+    "question": [
+      "A student is sorting sentences by voice. Three of the sentences below are in active voice. <b><i>One is not. Identify the odd one out.</b></i>"
+    ],
+    "options": [
+      {"text": "The chef prepared a three-course meal for the guests."},
+      {"text": "The young journalist interviewed the mayor after the press conference."},
+      {"text": "The annual report was reviewed by the board of directors."},
+      {"text": "The children planted a tree in the school garden last spring."}
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 5,
+    "question": [
+      "A teacher writes this sentence on the board:<br><b><i>\"The old bridge was repaired by the construction team last summer.\"</b></i><br>She asks two students to convert it into the active voice.<br><b><i>Amir writes: \"The construction team repaired the old bridge last summer.\"<br>Sara writes: \"The old bridge repaired by the construction team last summer.\"</i><br>Which student got it right</b>?"
+    ],
+    "options": [
+      {"text": "Only Amir"},
+      {"text": "Only Sara"},
+      {"text": "Both Amir and Sara"},
+      {"text": "Neither Amir nor Sara"}
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 6,
+    "question": [
+      "A teacher writes this sentence on the board:<br><b><i>\"The fire destroyed three houses on the same street.\"</b></i><br>She asks two students to convert it into passive voice.<br><b><i>Priya writes: \"Three houses were destroyed on the same street by the fire.\"<br>Khalid writes: \"Three houses was destroyed on the same street by the fire.\"</i><br>Which student got it right</b>?"
+    ],
+    "options": [
+      {"text": "Only Priya"},
+      {"text": "Only Khalid"},
+      {"text": "Both Priya and Khalid"},
+      {"text": "Neither Priya and Khalid"}
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 7,
+    "question": [
+      "A teacher writes this sentence on the board:<br><b><i>\"The trophy was placed on the top shelf.\"</b></i><br>She tells the class to convert it to the active voice using a general subject based on context.<br><b><i>Omar writes: \"Someone placed the trophy on the top shelf.\"<br>Nadia writes: \"The trophy placed on the top shelf.\"</i><br>Which student got it right</b>?"
+    ],
+    "options": [
+      {"text": "Only Omar"},
+      {"text": "Only Nadia"},
+      {"text": "Both Omar and Nadia"},
+      {"text": "Neither Omar nor Nadia"}
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 8,
+    "question": [
+      "A teacher writes this sentence on the board:<br><b><i>\"Someone stole the money from the safe.\"</b></i><br>She then asks her students to transform it into passive voice.<br>Two students attempt the conversion:<br><b><i>Hamza writes: \"The money was stolen from the safe.\"<br>Leila writes: \"The money stolen from the safe.\"</i><br>Which student responded correctly</b>?"
+    ],
+    "options": [
+      {"text": "Only Hamza"},
+      {"text": "Only Leila"},
+      {"text": "Both are equally correct"},
+      {"text": "Neither Hamza nor Leila"}
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 9,
+    "question": [
+      "A student attempts to convert the following active sentence into passive voice:<br><b><i>\"The manager approved the new policy yesterday.\"</i></b><br>The student writes:<br><b><i>\"The new policy was approve by the manager yesterday.\"</i><br>Which of the following is the correctly rewritten version</b>?"
+    ],
+    "options": [
+      {"text": "The new policy approved by the manager yesterday."},
+      {"text": "The new policy was approved by the manager yesterday."},
+      {"text": "The new policy were approved by the manager yesterday."},
+      {"text": "The new policy was approving by the manager yesterday."}
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 10,
+    "question": [
+      "A student attempts to convert the following passive sentence into active voice:<br><b><i>\"The winning entry was chosen by her.\"</i></b><br>The student writes:<br><b><i>\"Her chose the winning entry.\"</i></b><br>Which of the following is the correctly rewritten version?"
+    ],
+    "options": [
+      {"text": "Her chose the winning entry."},
+      {"text": "The winning entry chose by her."},
+      {"text": "She chose the winning entry."},
+      {"text": "She was chosen for the winning entry."}
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 11,
+    "question": [
+      "Complete the sentence using the correct option:<br><b><i>Despite his personal disagreement, Ravi spoke with great ______ toward the senior judge, acknowledging her experience and authority.</i></b>"
+    ],
+    "options": [
+      {"text": "Assuaged"},
+      {"text": "Scrupulosity"},
+      {"text": "Deference"},
+      {"text": "Dawn on Someone"}
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 12,
+    "question": [
+      "What is the meaning of the word \"Assuaged\"?"
+    ],
+    "options": [
+      {"text": "Showed deep respect toward someone"},
+      {"text": "Became clear or understood suddenly"},
+      {"text": "Reduced or eased an intense feeling"},
+      {"text": "Paid excessive attention to moral details"}
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 13,
+    "question": [
+      "Complete the sentence using the correct option:<br><b><i>The hikers left ______ to avoid the afternoon heat and reach the summit before noon.</i></b>"
+    ],
+    "options": [
+      {"text": "Dawn on Someone"},
+      {"text": "At the crack of dawn"},
+      {"text": "Scrupulosity"},
+      {"text": "Assuaged"}
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 14,
+    "question": [
+      "What does the phrase \"Dawn on Someone\" mean?"
+    ],
+    "options": [
+      {"text": "To show respect toward someone important"},
+      {"text": "To wake up very early in the morning"},
+      {"text": "To realise or understand something suddenly"},
+      {"text": "To reduce feelings of fear or anger"}
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 15,
+    "question": [
+      "Complete the sentence using the correct option:<br><b><i>Her extreme ______ made her check every detail repeatedly, ensuring that her work met the highest ethical and professional standards.</i></b>"
+    ],
+    "options": [
+      {"text": "Deference"},
+      {"text": "Assuaged"},
+      {"text": "Scrupulosity"},
+      {"text": "At the crack of dawn"}
+    ],
+    "answer": 2
+  }
+ 
+]
+
+
+
+
+    }
+  ]
+}
